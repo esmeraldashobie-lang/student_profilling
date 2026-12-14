@@ -1,0 +1,45 @@
+/* Admin global styles */
+body { background:#f8f9fc; font-family: system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif; color:#333; }
+
+.admin-container { display:flex; min-height:100vh; }
+.main-content { flex:1; padding:20px; }
+
+/* Cards and layout */
+.card { background:#fff; padding:20px; border-radius:12px; box-shadow:0 2px 10px rgba(0,0,0,0.06); margin-bottom:20px; }
+.row { display:flex; align-items:center; gap:16px; }
+.grid { display:grid; grid-template-columns: 1fr 1fr; gap:16px; }
+.label { font-weight:bold; color:#555; }
+.value { color:#333; }
+.avatar { width:120px; height:120px; border-radius:50%; object-fit:cover; border:3px solid #f0f0f0; }
+
+/* Header */
+.header { background:#fff; padding:18px; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.06); margin-bottom:20px; display:flex; justify-content:space-between; align-items:center; }
+.header h1 { margin:0; font-size:1.6rem; color:#333; }
+
+/* Buttons */
+.btn { padding:8px 14px; border:none; border-radius:6px; cursor:pointer; text-decoration:none; display:inline-block; }
+.btn-primary { background:#4e73df; color:#fff; }
+.btn-secondary { background:#6c757d; color:#fff; }
+.btn-warning { background:#f6c23e; color:#fff; }
+.btn-danger { background:#dc3545; color:#fff; }
+.btn-view { background:#36b9cc; color:#fff; border:none; padding:6px 12px; border-radius:4px; text-decoration:none; display:inline-block; }
+.btn-sm { padding:4px 8px; font-size:12px; }
+
+/* Tables */
+.table, .data-table { width:100%; border-collapse:collapse; }
+.table th, .table td, .data-table th, .data-table td { padding:12px; text-align:left; border-bottom:1px solid #e6e9f2; }
+.table thead th, .data-table th { background:#f8f9fc; color:#555; font-weight:700; }
+.table-container { background:#fff; border-radius:10px; box-shadow:0 2px 8px rgba(0,0,0,0.06); overflow:hidden; }
+
+/* Badges */
+.badge { display:inline-block; padding:2px 8px; border-radius:12px; font-size:12px; }
+.badge-success { background:#d4edda; color:#155724; }
+.badge-warn { background:#fff3cd; color:#856404; }
+
+/* Modals */
+.modal { display:none; position:fixed; z-index:1200; inset:0; background-color:rgba(0,0,0,0.45); overflow-y:auto; }
+.modal-content { background:#fff; margin:3% auto; padding:18px; border-radius:10px; width:92%; max-width:540px; max-height:85vh; overflow:auto; -webkit-overflow-scrolling: touch; }
+.close { color:#666; float:right; font-size:26px; font-weight:700; cursor:pointer; }
+.modal-content label { display:block; margin-top:10px; }
+.modal-content input, .modal-content select { width:100%; padding:8px; margin-top:5px; border:1px solid #ccc; border-radius:4px; }
+.modal-content button { margin-top:15px; }

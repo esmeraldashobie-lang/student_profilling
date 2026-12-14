@@ -1,0 +1,165 @@
+/* Global */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #eef1f6;
+    color: #333;
+    line-height: 1.6;
+}
+h1, h2, h3 {
+    font-weight: 700;
+    color: #2d3748;
+    margin-bottom: 15px;
+}
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Card layout */
+.card {
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+/* Form */
+form h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: #4a5568;
+}
+textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e0;
+    font-size: 14px;
+    resize: vertical;
+    transition: 0.3s;
+    margin-bottom: 15px;
+}
+textarea:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 6px rgba(78,115,223,0.4);
+    outline: none;
+}
+label {
+    font-weight: 600;
+    display: block;
+    margin: 8px 0;
+    color: #444;
+}
+input[type="checkbox"] {
+    margin-right: 8px;
+    transform: scale(1.1);
+    cursor: pointer;
+}
+button, input[type="submit"] {
+    background: #4e73df;
+    border: none;
+    color: #fff;
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+button:hover, input[type="submit"]:hover {
+    background: #3752c3;
+}
+
+/* Profile section */
+.profile p {
+    margin: 8px 0;
+    font-size: 15px;
+    color: #444;
+}
+.profile strong {
+    color: #2d3748;
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 12px;
+}
+th, td {
+    padding: 14px 16px;
+    text-align: left;
+    font-size: 15px;
+}
+th {
+    background-color: #f1f4fa;
+    color: #4a5568;
+    font-weight: 700;
+    border-bottom: 2px solid #e2e8f0;
+}
+tbody tr {
+    background: #fff;
+    border-bottom: 1px solid #e2e8f0;
+    transition: background 0.2s;
+}
+tbody tr:hover {
+    background: #f9fafc;
+}
+
+/* Clearance status badges */
+.clearance-status {
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-block;
+}
+.clearance-approved {
+    background-color: #c6f6d5;
+    color: #22543d;
+}
+.clearance-hold {
+    background-color: #fefcbf;
+    color: #744210;
+}
+.clearance-pending {
+    background-color: #e2e8f0;
+    color: #2d3748;
+}
+
+/* Action buttons */
+.action-btn {
+    display: inline-block;
+    padding: 10px 10px;
+    margin-top: 12px;
+    background: #4e73df;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background 0.3s;
+    font-size: 13px;
+}
+.action-btn:hover {
+    background: #3752c3;
+}
+
+
+/* Print styling */
+@media print {
+    body * { visibility: hidden; }
+    #printable-clearance, #printable-clearance * { visibility: visible; }
+    #printable-clearance {
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 100%;
+        box-shadow: none;
+        margin: 0;
+        padding: 0;
+    }
+    form, button, a { display: none !important; }
+}

@@ -1,0 +1,161 @@
+*{margin:0;padding:0;box-sizing:border-box;font-family:'Arial',sans-serif}
+    body{
+        background-image:url('../uploads/school.jpg');
+        background-size: cover;
+        background-position: center;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .registration-overlay{
+        background: rgba(0,0,0,.6);
+        width: 100%;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 20px;
+    }
+    .registration-container{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        max-width: 1200px;
+        width: 100%;
+        justify-content: center;
+    }
+    .form-box{
+        background: #fff;
+        padding: 30px;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0,0,0,.2);
+        width: 100%;
+        max-width: 550px;
+    }
+    .form-box h2{
+        text-align: center;
+        margin-bottom: 25px;
+        color: #2c3e50;
+        border-bottom: 3px solid #667eea;
+        padding-bottom: 15px;
+        font-size: 28px;
+    }
+    .form-group{
+        margin-bottom: 20px;
+        position: relative;
+    }
+    .form-group label{
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #2c3e50;
+        font-size: 14px;
+    }
+    .form-group input,.form-group select,.form-group textarea{
+        width: 100%;
+        padding: 12px 15px;
+        border: 2px solid #ddd;
+        border-radius: 8px;
+        font-size: 16px;
+        transition: border-color .3s;}
+    .form-group input:focus,.form-group select:focus,.form-group textarea:focus{
+        border-color: #667eea;
+        outline: none;
+    }
+    .form-group textarea{
+        height: 100px;
+        resize: vertical;
+    }
+    .password-container{
+        position: relative;
+    }
+    .toggle-password{
+        position: absolute;
+        right: 15px;
+        top: 50%;
+        transform: translateY(-50%);
+        cursor: pointer;
+        color: #777;
+    }
+    .toggle-password:hover{
+        color: #333;
+    }
+    .form-row{
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap; 
+    }
+    .form-row .form-group{
+        flex: 1;
+        min-width: 200px;
+    }
+    .btn{
+        width: 100%;
+        padding: 15px;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        color: #fff;
+        border: none;
+        border-radius: 8px;
+        font-size: 18px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: transform .3s,box-shadow .3s;
+        margin-top: 10px;
+    }
+    .btn:hover{
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,0,0,.3);
+    }
+    .login-link{
+        text-align: center;
+        margin-top: 25px;
+        color: #666;
+        font-size: 15px;
+    }
+    .login-link a{
+        color: #667eea;
+        text-decoration: none;
+        font-weight: bold;
+        transition: color .3s;
+    }
+    .login-link a:hover{
+        color: #764ba2;
+        text-decoration: underline;
+    }
+    .error-message{
+        color: #e74a3b;
+        font-size: 14px;
+        margin-top: 5px;
+    }
+    .info-message{
+        background: #eef6ff;
+        color: #0b62c1;
+        padding: 12px;
+        border-radius: 8px;
+        margin-bottom: 15px;
+        border-left: 4px solid #0b62c1;
+    }
+    @media (max-width:768px){
+        .registration-container{flex-direction:column;align-items:center}
+        .form-box{max-width:100%}
+        .form-row{flex-direction:column;gap:0}
+        .form-row .form-group{min-width:100%}
+    }
+    .student-form{
+        border-top: 5px solid #4e73df;
+    }
+    .parent-form{
+        border-top: 5px solid #6f42c1;
+    }
+    .form-note{
+        background: #f8f9fa;
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 20px;
+        border-left: 4px solid #667eea;
+        font-size: 14px;
+        color: #555;
+        }
